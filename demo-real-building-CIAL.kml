@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>CIAL Arrival Terminal Rooftop — Real Solar Building (Reference)</name>
+    <Placemark>
+      <name>International Arrival Terminal Block, Cochin International Airport</name>
+      <description>
+        Real building with a real rooftop solar plant: 100 kWp, 400 x 250Wp polycrystalline
+        panels, commissioned April 2013 — Kerala's first grid-connected rooftop solar plant.
+        This polygon is an APPROXIMATE rectangle sized (~1,000 sq.m) to match the plant's real
+        400-panel footprint — it is not traced from a survey. For an exact outline, open Google
+        Earth at these coordinates and trace the actual arrival-terminal roof yourself.
+      </description>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              76.401600,10.152340,0
+              76.402040,10.152340,0
+              76.402040,10.152150,0
+              76.401600,10.152150,0
+              76.401600,10.152340,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>
